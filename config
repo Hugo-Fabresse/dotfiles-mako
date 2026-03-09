@@ -1,0 +1,38 @@
+# ───────────────────────────────────────────
+# mako — configuration minimaliste
+# DA : noir absolu, blanc pur, zéro bruit
+# ───────────────────────────────────────────
+
+font=Maple Mono NF 11
+background-color=#000000
+text-color=#ffffff
+border-color=#ffffff
+border-size=1
+border-radius=8
+
+width=320
+height=100
+margin=12
+padding=14
+
+anchor=top-right
+
+default-timeout=4000
+ignore-timeout=0
+
+max-visible=3
+
+[urgency=low]
+background-color=#000000
+text-color=#aaaaaa
+border-color=#333333
+
+[urgency=normal]
+background-color=#000000
+text-color=#ffffff
+border-color=#ffffff
+
+[urgency=high]
+background-color=#000000
+text-color=#ff4444
+border-color=#ff4444
